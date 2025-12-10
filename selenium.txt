@@ -1,0 +1,28 @@
+go to the selenuim download, copy the path paste in program and add a / with chrome drive at the end
+
+go to apple system , preferences, security and privacy
+
+xpath is the most secured way of searching for something on selenium.
+when looking for all the elements use find elements instead of find element
+
+to click just add .click()
+getthe name of the link from the screen not necessarily from developers tools because any clickable screen works
+
+BIG RULE: JUST CALL THINGS DIRECTLY NO MATTER HOW NESTED THEY ARE BEFORE USING PARENT CHILD
+
+if you see a class name with a space, eg title productName... .title .productName for css selector elements would
+usually return different things
+
+if there are three names in a class eg "product locked attribute" as in a game; just apply common sense.an use locked
+when searching
+
+when getting parent child attribute. you can get an element and simply find another elemnt inside another element.driver.
+find elemnt and el in elemnt.find elemnt
+
+check cookies.py to see how to block bots from seeing selenium when  controlling a website
+
+ACTION CHAIN (TECH WITH TIM): really cool to make things faster
+
+
+To further scrape, use insomnia, go to inspect, network,XHR, reload the server /page,
+tutorial video: https://www.youtube.com/watch?v=DqtlR0y0suo
